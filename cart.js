@@ -211,7 +211,7 @@ class ShoppingCart {
                     <div>
                         <label style="font-size: 0.85rem; color: white; display: flex; align-items: center; gap: 8px; cursor: pointer;">
                             <input type="checkbox" id="hand-delivery-checkbox" ${this.isHandDelivery ? 'checked' : ''} onchange="cart.toggleHandDelivery(this)" style="accent-color: #ff69b4; width: 16px; height: 16px;">
-                            Remise en main propre (Frais de port offerts)
+                            Remise en main propre sur la commune de RILHAC-RANCON 87570 (Frais de port offerts)
                         </label>
                     </div>
 
