@@ -181,31 +181,7 @@
 
         img { max-width: 100% !important; height: auto !important; }
 
-        /* --- Produits vendus --- */
-        .product.sold .img-container { position: relative; }
-        .product.sold img { filter: grayscale(60%) brightness(0.6); }
-        .sold-badge {
-            position: absolute;
-            top: 12px;
-            left: 50%;
-            transform: translateX(-50%) rotate(-4deg);
-            background: #ff69b4;
-            color: black;
-            font-weight: 700;
-            font-size: 0.85rem;
-            padding: 6px 16px;
-            border-radius: 20px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
-            z-index: 5;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-        .product.sold .add-to-cart {
-            background: rgba(255,255,255,0.15);
-            color: rgba(255,255,255,0.6) !important;
-            cursor: not-allowed;
-            pointer-events: none;
-        }
+
 
         /* --- Lightbox (zoom sur les photos) --- */
         .product .img-container img { cursor: zoom-in; }
@@ -299,7 +275,6 @@
     <div class="cat-nav">
         <a href="#all" class="filter-btn active" onclick="filterByCategory('all', this)">Tous les produits</a>
         <a href="#boite" class="filter-btn" onclick="filterByCategory('boite', this)">Boîtes</a>
-        <a href="#savon" class="filter-btn" onclick="filterByCategory('savon', this)">Porte-savons</a>
         <a href="#des" class="filter-btn" onclick="filterByCategory('des', this)">Dés</a>
         <a href="#animal" class="filter-btn" onclick="filterByCategory('animal', this)">Animaux</a>
         <a href="#zen" class="filter-btn" onclick="filterByCategory('zen', this)">Statuettes</a>
@@ -343,91 +318,6 @@ décoration mystique<br>
             </div>
             <button class="add-to-cart" data-id="BOITE-SERP-001" data-name="Boîte Cachette Nocturne" data-price="20.00">Ajouter au panier</button>
         </div>
-
-        <div class="product savon" itemscope itemtype="https://schema.org/Product">
-            <h2 itemprop="name">🌿 PORTE-SAVON "VERT ÉMÉRAUDE"</h2>
-            <div class="img-container"><img src="images/PORT-SAV/PORT-SAV-001.jpg" alt="Porte-savon émeraude" loading="lazy" itemprop="image"></div>
-            <div class="product-description" itemprop="description">🌿 Une ambiance naturelle et élégante au quotidien</div>
-            <span class="view-details-link" onclick="toggleProductDetails(this)">🔽 Voir les détails</span>
-            <div class="product-details-container">
-                <div class="product-specs">📏 ~12 x 9 cm | ⚖️ ~200 g</div>
-                <div class="product-details">
-                    <strong>💎 Pourquoi vous allez l'adorer :</strong><br>
-✔ Éclat tropical qui illumine l'espace<br>
-✔ Pièce unique<br>
-✔ Résine solide et brillante<br>
-✔ Idéal pour offrir 🎁<br><br>
-                    <strong>🎁 Parfait pour :</strong><br>
-cadeau original<br>
-déco salle de bain<br>
-ambiance tropicale<br>
-                </div>
-            </div>
-            <div itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <p class="price"><span itemprop="price" content="15.00">15,00 €</span></p>
-                <meta itemprop="priceCurrency" content="EUR">
-                <meta itemprop="availability" content="https://schema.org/InStock">
-                <meta itemprop="itemCondition" content="https://schema.org/NewCondition">
-            </div>
-            <button class="add-to-cart" data-id="PORT-SAV-001" data-name="Porte-savon Vert Émeraude" data-price="15.00">Ajouter au panier</button>
-        </div>
-
-        <div class="product savon" itemscope itemtype="https://schema.org/Product">
-            <h2 itemprop="name">🌙 PORTE-SAVON "BLEU NUIT"</h2>
-            <div class="img-container"><img src="images/PORT-SAV/PORT-SAV-002.jpg" alt="Porte-savon design bleu nuit effet céleste - Décoration artisanale Haute-Vienne" loading="lazy" itemprop="image"></div>
-            <div class="product-description" itemprop="description">🌙 Une ambiance apaisante et étoilée au quotidien</div>
-            <span class="view-details-link" onclick="toggleProductDetails(this)">🔽 Voir les détails</span>
-            <div class="product-details-container">
-                <div class="product-specs">📏 ~14 x 10 cm | ⚖️ ~140 g</div>
-                <div class="product-details">
-                    <strong>💎 Pourquoi vous allez l'adorer :</strong><br>
-✔ Profondeur nocturne apaisante<br>
-✔ Pièce unique<br>
-✔ Résine solide et brillante<br>
-✔ Idéal pour offrir 🎁<br><br>
-                    <strong>🎁 Parfait pour :</strong><br>
-cadeau original<br>
-déco salle de bain<br>
-ambiance zen<br>
-                </div>
-            </div>
-            <div itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <p class="price"><span itemprop="price" content="15.00">15,00 €</span></p>
-                <meta itemprop="priceCurrency" content="EUR">
-                <meta itemprop="availability" content="https://schema.org/InStock">
-                <meta itemprop="itemCondition" content="https://schema.org/NewCondition">
-            </div>
-            <button class="add-to-cart" data-id="PORT-SAV-002" data-name="Porte-savon Bleu Nuit" data-price="15.00">Ajouter au panier</button>
-        </div>
-
-        <div class="product savon" itemscope itemtype="https://schema.org/Product">
-            <h2 itemprop="name">✨ PORTE-SAVON "CRÂNES PAILLETÉS"</h2>
-            <div class="img-container"><img src="images/PORT-SAV/PORT-SAV-003.jpg" alt="Porte-savon style rock crânes pailletés en résine - Objet déco unique Haute-Vienne" loading="lazy" itemprop="image"></div>
-            <div class="product-description" itemprop="description">💀 Une touche rock et brillante pour votre salle de bain</div>
-            <span class="view-details-link" onclick="toggleProductDetails(this)">🔽 Voir les détails</span>
-            <div class="product-details-container">
-                <div class="product-specs">📏 ~12 x 9 cm | ⚖️ ~250 g</div>
-                <div class="product-details">
-                    <strong>💎 Pourquoi vous allez l'adorer :</strong><br>
-✔ Design original qui attire le regard<br>
-✔ Pièce unique<br>
-✔ Résine solide et brillante<br>
-✔ Idéal pour offrir 🎁<br><br>
-                    <strong>🎁 Parfait pour :</strong><br>
-cadeau original<br>
-déco salle de bain<br>
-ambiance rock et unique<br>
-                </div>
-            </div>
-            <div itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <p class="price"><span itemprop="price" content="15.00">15,00 €</span></p>
-                <meta itemprop="priceCurrency" content="EUR">
-                <meta itemprop="availability" content="https://schema.org/InStock">
-                <meta itemprop="itemCondition" content="https://schema.org/NewCondition">
-            </div>
-            <button class="add-to-cart" data-id="PORT-SAV-003" data-name="Porte-savon Crânes Pailletés" data-price="15.00">Ajouter au panier</button>
-        </div>
-
         <div class="product des" itemscope itemtype="https://schema.org/Product">
             <h2 itemprop="name">🌙 Dé décoratif "Rêve"</h2>
             <div class="img-container">
